@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.lavafrai.svogame.itemphteamarmbandsysicguns.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "teamarmbands.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
