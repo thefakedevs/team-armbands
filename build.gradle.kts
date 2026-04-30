@@ -28,7 +28,7 @@ repositories {
 
     maven {
         name = "svocraftRepository"
-        url = uri("https://reposilite.artembay.ru/releases")
+        url = uri("https://reposilite.baechka.me/releases")
     }
 }
 
